@@ -1,0 +1,38 @@
+# Default pipeline configuration — reproduces the paper's headline results.
+# These values mirror radar_har.config.PipelineConfig defaults. Scripts accept
+# CLI overrides (e.g. --data-dir, --classes, --jobs); this file documents the
+# canonical settings in one place.
+
+data_dir: data/people
+
+# Class setup: five-class benchmark excludes squat (headline). Use [] for six-class.
+exclude_classes: [squat]
+
+# Signal / windowing
+target_fs: 50.0            # Hz (nominal on-chip frame rate)
+min_pres_frames: 40        # drop clips with fewer presence frames
+window_size: 100           # frames per window
+window_stride: 25          # frame stride between windows
+speed_active_threshold: 0.05
+
+# Feature extraction
+channels: [speed, distance, elevation, azimuth, x, y, z]
+autocorr_lags: [10, 25, 50, 75]
+freq_bands: [[0.0, 0.5], [0.5, 2.0], [2.0, 5.0]]
+clip_agg_keys:
+  - speed_max_abs
+  - speed_std
+  - speed_impulsiveness
+  - speed_active_frac
+  - z_range
+  - z_diff_rms
+  - elevation_diff_rms
+  - distance_range
+  - z_dom_freq
+  - speed_q90
+
+# Model / reproducibility
+seed: 42
+n_jobs: -1                 # set to 1 for strict single-thread determinism
+rf_n_estimators: 600
+rf_min_samples_leaf: 2

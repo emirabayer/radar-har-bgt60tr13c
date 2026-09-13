@@ -1,0 +1,15 @@
+# Pinned to the versions used to produce the reported results (Python 3.11–3.14).
+# scikit-learn's version can affect exact Random Forest numbers; pin it to
+# reproduce the paper's figures to the reported precision.
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+scikit-learn==1.9.1
+matplotlib==3.11.1
+seaborn==0.13.2
+joblib==1.6.0
+
+# Only required for scripts/ensemble_ablation.py (the four-model ablation).
+# The headline Random-Forest pipeline does NOT need these.
+lightgbm==4.7.0
+xgboost==3.4.1

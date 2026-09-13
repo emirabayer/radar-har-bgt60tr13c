@@ -1,0 +1,35 @@
+Dataset license — Creative Commons Attribution 4.0 International (CC BY 4.0)
+================================================================================
+
+STATUS: The dataset is NOT yet publicly released and is NOT included in this
+repository. It will be released only after any required institutional review or
+authorization concerning data sharing has been completed. The terms below are the
+license that WILL apply to the anonymized dataset once it is released.
+
+The human-subject radar dataset (the anonymized `data/people/` recordings), once
+released, is licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0).
+
+You are free to:
+  * Share  — copy and redistribute the material in any medium or format.
+  * Adapt  — remix, transform, and build upon the material for any purpose,
+             even commercially.
+
+Under the following term:
+  * Attribution — You must give appropriate credit (cite the paper below), provide
+    a link to this license, and indicate if changes were made.
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+Attribution / citation: see CITATION.cff and the BibTeX block in README.md.
+
+--------------------------------------------------------------------------------
+Scope note:
+  * This CC BY 4.0 license applies to the DATASET only (files under `data/`).
+  * The SOURCE CODE is licensed separately under the MIT License — see LICENSE.
+
+Privacy note:
+  * All subject identifiers in this release are anonymized (P01–P17). No names or
+    identifying imagery are included. Participants provided informed consent for
+    the collection and release of this anonymized data.

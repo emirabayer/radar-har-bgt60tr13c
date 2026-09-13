@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite the paper below."
+title: "Cross-Subject Human Activity Recognition on an Affordable 60 GHz FMCW Radar Sensor: A Presence-Aware Feature Pipeline and Classical Machine-Learning Benchmark"
+authors:
+  - given-names: "Emir Arda"
+    family-names: "Bayer"
+    affiliation: "Dept. of Electrical and Electronics Engineering, Bilkent University, Ankara, Türkiye"
+  - given-names: "Eren"
+    family-names: "Polat"
+    affiliation: "Dept. of Electrical and Electronics Engineering, Bilkent University, Ankara, Türkiye"
+  - given-names: "Pınar"
+    family-names: "Eliş"
+    affiliation: "Dept. of Electrical and Electronics Engineering, Bilkent University, Ankara, Türkiye"
+  - given-names: "Kaan Ata"
+    family-names: "Uğur"
+    affiliation: "Dept. of Electrical and Electronics Engineering, Bilkent University, Ankara, Türkiye"
+  - given-names: "Mehmet Efe"
+    family-names: "Çaycı"
+    affiliation: "Dept. of Electrical and Electronics Engineering, Bilkent University, Ankara, Türkiye"
+  - given-names: "Kaan"
+    family-names: "Ermertcan"
+    affiliation: "Dept. of Electrical and Electronics Engineering, Bilkent University, Ankara, Türkiye"
+  - given-names: "Mehmet Alper"
+    family-names: "Kutay"
+    affiliation: "Dept. of Electrical and Electronics Engineering, Bilkent University, Ankara, Türkiye"
+  - given-names: "Hasaan"
+    family-names: "Ijaz"
+    affiliation: "Beko Corporate, Türkiye"
+license: MIT                # source code license
+license-url: "https://opensource.org/licenses/MIT"
+repository-code: "TODO: https://github.com/<org>/<repo>"
+keywords:
+  - human activity recognition
+  - FMCW radar
+  - 60 GHz
+  - BGT60TR13C
+  - leave-one-subject-out
+  - random forest
+preferred-citation:
+  type: conference-paper
+  title: "Cross-Subject Human Activity Recognition on an Affordable 60 GHz FMCW Radar Sensor: A Presence-Aware Feature Pipeline and Classical Machine-Learning Benchmark"
+  authors:
+    - {given-names: "Emir Arda", family-names: "Bayer"}
+    - {given-names: "Eren", family-names: "Polat"}
+    - {given-names: "Pınar", family-names: "Eliş"}
+    - {given-names: "Kaan Ata", family-names: "Uğur"}
+    - {given-names: "Mehmet Efe", family-names: "Çaycı"}
+    - {given-names: "Kaan", family-names: "Ermertcan"}
+    - {given-names: "Mehmet Alper", family-names: "Kutay"}
+    - {given-names: "Hasaan", family-names: "Ijaz"}
+  collection-title: "Proceedings of the IEEE International Conference on Consumer Electronics (ICCE)"
+  year: 2027
+  # TODO: fill in once assigned.
+  doi: "TODO"
+  pages: "TODO"

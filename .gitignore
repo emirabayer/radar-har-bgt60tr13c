@@ -1,0 +1,49 @@
+# ── Privacy: NEVER commit subject-identifying material ───────────────────────
+# Local-only working tree with the real-name data and the private ID map.
+prev_code/
+# Dataset is not released until required institutional review/authorization is
+# complete — keep it local only (data/README.md IS tracked).
+data/people/
+**/SUBJECT_ID_MAP.PRIVATE.csv
+*.PRIVATE.*
+hasaan_feedbacks/
+
+# ── Internal / non-public documents ──────────────────────────────────────────
+*Review*.pdf
+*review*.pdf
+Round4_ExternalReview_Fixes.md
+# Paper sources and vendor PDFs live with the paper, not the code repo.
+# (gitignore has no inline comments — keep comments on their own lines.)
+*.tex
+*.pdf
+
+# ── Generated results / model artifacts ──────────────────────────────────────
+results/*.csv
+results/*.png
+results/*.joblib
+results/*.pkl
+confusion_matrix_*.png
+!results/.gitkeep
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+.venv_probe/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ── OS / IDE ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# local-only notes
+REPO_AUDIT.md
