@@ -28,7 +28,7 @@ authors:
     affiliation: "Beko Corporate, Türkiye"
 license: MIT                # source code license
 license-url: "https://opensource.org/licenses/MIT"
-repository-code: "TODO: https://github.com/<org>/<repo>"
+repository-code: "https://github.com/emirabayer/radar-har-bgt60tr13c"
 keywords:
   - human activity recognition
   - FMCW radar

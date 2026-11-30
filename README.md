@@ -57,20 +57,16 @@ python -m pip install -r requirements.txt   # pinned; Python 3.11–3.14
 
 ### 2. Data
 
-> **The dataset is not yet publicly available.** It will be released only after any
-> required institutional review or authorization concerning data sharing has been
-> completed (see [Ethics & consent](#ethics--consent)). This repository currently
-> contains the **code only**.
+> **The dataset is included in this repository** at `data/people/` and released under
+> CC BY 4.0 (see [Ethics & consent](#ethics--consent) and
+> [`LICENSE-DATA`](LICENSE-DATA)).
 
-Once released, the data go in `data/people/` as `<subject>/<activity>/<clip>.csv`
+The data live in `data/people/` as `<subject>/<activity>/<clip>.csv`
 (17 subjects `P01`–`P17`, six activities, ~60 clips each). See
-[`data/README.md`](data/README.md) for the CSV format and sensor details. Until then,
-the commands below run only if you have the dataset locally at that path (or point
-`--data-dir` / `RADAR_HAR_DATA` elsewhere).
+[`data/README.md`](data/README.md) for the CSV format and sensor details. Point
+`--data-dir` / `RADAR_HAR_DATA` elsewhere to use a copy at another path.
 
 ### 3. Reproduce the headline five-class LOSO result
-
-*(Requires the dataset — see the note above.)*
 
 ```bash
 python scripts/reproduce_results.py          # or:  make reproduce
@@ -168,14 +164,13 @@ identifying information was collected, and the data were anonymized prior to ana
 No institutional ethics-committee review was obtained prior to data collection. Given
 the non-invasive sensing modality, the absence of directly identifying information, and
 the voluntary informed-consent procedure, the study was conducted as minimal-risk
-research. **The dataset will not be publicly released until any required institutional
-review or authorization concerning data sharing has been completed.**
+research. **The anonymized dataset is released publicly under CC BY 4.0; the private
+name-to-ID map is retained by the authors and is not part of this release.**
 
 ## License
 
 - **Code:** MIT — see [`LICENSE`](LICENSE).
-- **Dataset:** not yet released. When released, it will be licensed CC BY 4.0 —
-  see [`LICENSE-DATA`](LICENSE-DATA).
+- **Dataset:** released under CC BY 4.0 — see [`LICENSE-DATA`](LICENSE-DATA).
 
 The Infineon BGT60TR13C datasheet is *not* redistributed here (vendor copyright); see
 Infineon's site.

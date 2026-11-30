@@ -1,9 +1,8 @@
 # ── Privacy: NEVER commit subject-identifying material ───────────────────────
 # Local-only working tree with the real-name data and the private ID map.
 prev_code/
-# Dataset is not released until required institutional review/authorization is
-# complete — keep it local only (data/README.md IS tracked).
-data/people/
+# data/people/ is released (CC BY 4.0, anonymized P01-P17) and IS tracked.
+# The private name-to-ID map and any real-name material stay local-only.
 **/SUBJECT_ID_MAP.PRIVATE.csv
 *.PRIVATE.*
 hasaan_feedbacks/

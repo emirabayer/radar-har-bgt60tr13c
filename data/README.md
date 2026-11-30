@@ -2,15 +2,12 @@
 
 > ## Availability
 >
-> **The dataset is not included in this repository and is not yet publicly released.**
-> It will be released only after any required institutional review or authorization
-> concerning data sharing has been completed. When released, it will be licensed under
-> **CC BY 4.0** (see [`../LICENSE-DATA`](../LICENSE-DATA)), separately from the
-> MIT-licensed code.
+> **The dataset is included in this repository at `data/people/` and is released under
+> [CC BY 4.0](../LICENSE-DATA)**, separately from the MIT-licensed code.
 >
-> This page documents the format so the code is understandable in the meantime. To run
-> the pipeline before public release you need the dataset locally at `data/people/`
-> (or point `--data-dir` / the `RADAR_HAR_DATA` environment variable elsewhere).
+> This page documents the format. The pipeline reads the dataset from `data/people/`
+> by default (or point `--data-dir` / the `RADAR_HAR_DATA` environment variable
+> elsewhere).
 
 ## Layout
 
@@ -57,5 +54,5 @@ identifying information was collected, and the data were anonymized prior to ana
 No institutional ethics-committee review was obtained prior to data collection. Given
 the non-invasive sensing modality, the absence of directly identifying information, and
 the voluntary informed-consent procedure, the study was conducted as minimal-risk
-research. The dataset will not be publicly released until any required institutional
-review or authorization concerning data sharing has been completed.
+research. The anonymized dataset is released publicly under CC BY 4.0; the private
+name-to-ID map is retained by the authors and is not part of this release.
